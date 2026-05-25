@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+# Базы данных (НЕ загружаем на GitHub)
+*.db
+*.sqlite
+*.sqlite3
+*.db3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Графики и картинки (опционально — убери * если хочешь загружать графики)
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Файлы с секретами
+*.env
+*.key
+*.pem
+
+# Логи
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
